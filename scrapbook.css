@@ -15,6 +15,10 @@
 .home-about { display: grid; grid-template-columns: 230px 1fr; gap: 4rem; align-items: center; }
 .home-about .print img { aspect-ratio: 4 / 5; object-position: center 35%; }
 
+.print-flight video { aspect-ratio: 16 / 9; }
+.print-flight figcaption { text-align: left; padding-left: 0.4rem; }
+.print-log { width: 62%; margin: -0.75rem 0 0 auto; }
+
 /* Projects */
 .projects-head p { font-size: 1.1rem; }
 .project { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem 3.5rem; align-items: center; }
