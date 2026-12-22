@@ -30,6 +30,50 @@
     <div class="projects-grid">
 
       <div class="project-card">
+        <img src="images/flight-sensors-dashboard.png" alt="Python ground-station dashboard replaying a flight log, with airspeed, altitude, attitude, and IMU plots" style="width:100%; border-radius:6px; margin-bottom:0.75rem;">
+        <div style="display:flex; gap:0.75rem; width:60%; margin-bottom:1.25rem;">
+          <img src="images/flight-sensors-board.png" alt="Hand-assembled perf board with ESP32, SD card module, IMU, and barometric sensor" style="flex:1; min-width:0; aspect-ratio:5/7; object-fit:cover; border-radius:6px;">
+          <img src="images/flight-sensors-test-stand.png" alt="Sensor board wired to a motor thrust stand, speed controller, and battery on a workbench" style="flex:1; min-width:0; aspect-ratio:5/7; object-fit:cover; border-radius:6px;">
+        </div>
+        <div class="project-card-header">
+          <h3>Penn Aerial Robotics — In-Flight Sensors</h3>
+          <div class="project-links">
+            <a href="https://github.com/pennaerial/blackbox" class="project-link" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+        <div class="tag-list">
+          <span class="tag">ESP32</span>
+          <span class="tag">Embedded C</span>
+          <span class="tag">Sensor Integration</span>
+          <span class="tag">Python</span>
+        </div>
+        <p>
+          Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis. University of Pennsylvania, Fall 2026.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <div style="display:flex; align-items:flex-start; gap:0.75rem; margin-bottom:1.25rem;">
+          <img src="images/ecg-waveform.png" alt="Raw and filtered ECG waveforms with detected heartbeats marked" style="flex:1.54; min-width:0; aspect-ratio:796/517; border-radius:6px;">
+          <video src="images/ecg-demo.mp4" autoplay loop muted playsinline aria-label="ECG monitor demo showing the oscilloscope signal and an electrode on a forearm" style="flex:0.5625; min-width:0; aspect-ratio:9/16; object-fit:cover; border-radius:6px;"></video>
+        </div>
+        <div class="project-card-header">
+          <h3>ECG Monitor</h3>
+          <div class="project-links">
+            <a href="ECG_Monitor_Report.pdf" class="project-link" target="_blank">Report ↗</a>
+          </div>
+        </div>
+        <div class="tag-list">
+          <span class="tag">Analog Circuit Design</span>
+          <span class="tag">Signal Processing</span>
+          <span class="tag">Embedded Systems</span>
+        </div>
+        <p>
+          Built a portable, battery-powered ECG monitor that picks up the heart's millivolt-level electrical signal through skin electrodes and turns it into a clean waveform. The signal is digitized on an nRF52840 microcontroller and streamed over Bluetooth to a laptop, where a Python script displays the heartbeat waveform and calculates heart rate in real time.
+        </p>
+      </div>
+
+      <div class="project-card">
         <img src="images/wake-up-glasses.png" alt="Wake-Up Glasses prototype — headband with Raspberry Pi Pico and sensor wiring" style="width:30%; border-radius:6px; margin-bottom:1.25rem;">
         <div class="project-card-header">
           <h3>Wake-Up Glasses — Drowsiness Detection Wearable</h3>
@@ -80,26 +124,6 @@
         </div>
         <p>
           A University of Pennsylvania-themed two-player Monopoly implementation with Penn locations, jail mechanics, save/load functionality, and a configurable board loaded from text files. Built with Java Swing using an MVC architecture.
-        </p>
-      </div>
-
-      <div class="project-card">
-        <img src="images/flight-sensors-dashboard.png" alt="Python ground-station dashboard replaying a flight log, with airspeed, altitude, attitude, and IMU plots" style="width:100%; border-radius:6px; margin-bottom:0.75rem;">
-        <div style="display:flex; gap:0.75rem; margin-bottom:1.25rem;">
-          <img src="images/flight-sensors-board.png" alt="Hand-assembled perf board with ESP32, SD card module, IMU, and barometric sensor" style="flex:1; min-width:0; aspect-ratio:5/7; object-fit:cover; border-radius:6px;">
-          <img src="images/flight-sensors-test-stand.png" alt="Sensor board wired to a motor thrust stand, speed controller, and battery on a workbench" style="flex:1; min-width:0; aspect-ratio:5/7; object-fit:cover; border-radius:6px;">
-        </div>
-        <div class="project-card-header">
-          <h3>Penn Aerial Robotics — In-Flight Sensors</h3>
-        </div>
-        <div class="tag-list">
-          <span class="tag">ESP32</span>
-          <span class="tag">Embedded C</span>
-          <span class="tag">Sensor Integration</span>
-          <span class="tag">Python</span>
-        </div>
-        <p>
-          Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis. University of Pennsylvania, Fall 2026.
         </p>
       </div>
 
