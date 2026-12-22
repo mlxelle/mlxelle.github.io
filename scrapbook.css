@@ -1,0 +1,51 @@
+/* Home and Projects: extra layouts on top of about.css, which holds the shared scrapbook look. */
+.print { --tape: #efc9d0; --tape-2: #f6dde1; }
+.tape-sage { --tape: #babf94; --tape-2: #d3d7b6; }
+.tape-lilac { --tape: #d9d0da; --tape-2: #ece6ed; }
+.tilt-l { transform: rotate(-2deg); }
+.tilt-r { transform: rotate(2deg); }
+.print video { display: block; width: 100%; object-fit: cover; }
+
+/* Home */
+.home-hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2rem; align-items: center; padding: 2rem 0 1rem; }
+.home-hero p { font-size: 1.1rem; max-width: 31em; }
+.hero-flight { width: 100%; overflow: visible; }
+.flight-line { fill: none; stroke: var(--ink); stroke-width: 5; stroke-dasharray: 17 9; }
+.home-section { margin-top: 6rem; }
+.home-about { display: grid; grid-template-columns: 230px 1fr; gap: 4rem; align-items: center; }
+.home-about .print img { aspect-ratio: 4 / 5; object-position: center 35%; }
+
+/* Projects */
+.projects-head p { font-size: 1.1rem; }
+.project { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem 3.5rem; align-items: center; }
+.projects .project { margin-top: 4rem; }
+.projects .project + .project { margin-top: 7rem; }
+.projects .project:nth-child(even) { grid-template-columns: 1fr 1.4fr; }
+.projects .project:nth-child(even) .project-media { order: 2; }
+.project h2 { font-size: 2.4rem; margin-bottom: 0.5rem; }
+.project .project-skills { font-family: var(--hand); font-size: 1.5rem; line-height: 1.15; color: #96505f; }
+.nowrap { white-space: nowrap; }
+.project-pair { display: flex; gap: 1.5rem; width: 66%; margin: 2rem 0 0 1rem; }
+.project-pair .print { flex: 1; min-width: 0; }
+.project-pair img { aspect-ratio: 5 / 7; }
+.project-side { display: flex; align-items: center; gap: 1.25rem; }
+.project-side .print { min-width: 0; }
+.print-video { flex: 0.62; }
+.print-video video { aspect-ratio: 9 / 16; }
+.print-chart { flex: 1.54; }
+.print-small { width: 62%; margin-inline: auto; }
+.print-medium { width: 80%; margin-inline: auto; }
+
+@media (max-width: 800px) {
+  .home-hero, .home-about, .project, .projects .project:nth-child(even) { grid-template-columns: 1fr; }
+  .hero-flight { max-width: 300px; justify-self: center; }
+  .home-section { margin-top: 4.5rem; }
+  .home-about { gap: 2.5rem; }
+  .home-about .print { width: 200px; }
+  .projects .project:nth-child(even) .project-media { order: 0; }
+  .projects .project + .project { margin-top: 5rem; }
+}
+@media (max-width: 480px) {
+  .project-pair { width: 85%; }
+  .project-side { gap: 0.75rem; }
+}

@@ -6,10 +6,12 @@
   <title>Projects — M. Lee</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="scrapbook.css" />
 </head>
-<body>
+<body class="about-page">
 
   <nav>
     <a href="index.html" class="nav-logo">M. Lee</a>
@@ -47,13 +49,13 @@
           </div>
         </div>
         <div>
-          <h2>Penn Aerial Robotics: <span style="white-space:nowrap">In-Flight</span> Sensors</h2>
+          <h2>Penn Aerial Robotics: <span class="nowrap">In-Flight</span> Sensors</h2>
           <p class="project-skills">ESP32, Embedded C, Sensor Integration, Python</p>
           <p>
             Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis.
           </p>
-          <div class="btn-row">
-            <a href="https://github.com/pennaerial/blackbox" class="btn" target="_blank">GitHub</a>
+          <div class="intro-links">
+            <a href="https://github.com/pennaerial/blackbox" target="_blank">GitHub</a>
           </div>
         </div>
       </article>
@@ -75,8 +77,8 @@
           <p>
             Built a portable, battery-powered ECG monitor that picks up the heart's millivolt-level electrical signal through skin electrodes and turns it into a clean waveform. The signal is digitized on an nRF52840 microcontroller and streamed over Bluetooth to a laptop, where a Python script displays the heartbeat waveform and calculates heart rate in real time.
           </p>
-          <div class="btn-row">
-            <a href="ECG_Monitor_Report.pdf" class="btn" target="_blank">Report</a>
+          <div class="intro-links">
+            <a href="ECG_Monitor_Report.pdf" target="_blank">Report</a>
           </div>
         </div>
       </article>
@@ -94,8 +96,8 @@
           <p>
             Collaborated with a 3-person team to design a headband that detects drowsiness through sensor data and delivers real-time IoT alerts to an Apple Watch using a Raspberry Pico-based control system.
           </p>
-          <div class="btn-row">
-            <a href="https://devpost.com/software/wake-up-glasses" class="btn" target="_blank">Devpost</a>
+          <div class="intro-links">
+            <a href="https://devpost.com/software/wake-up-glasses" target="_blank">Devpost</a>
           </div>
         </div>
       </article>
@@ -113,8 +115,8 @@
           <p>
             Designing, testing, and optimizing propulsion systems to improve aircraft performance for the AIAA Design/Build/Fly Competition.
           </p>
-          <div class="btn-row">
-            <a href="2026DBF_UniversityOfPennsylvania_PROPOSAL.pdf" class="btn" target="_blank">Proposal</a>
+          <div class="intro-links">
+            <a href="2026DBF_UniversityOfPennsylvania_PROPOSAL.pdf" target="_blank">Proposal</a>
           </div>
         </div>
       </article>
@@ -132,8 +134,8 @@
           <p>
             A University of Pennsylvania-themed two-player Monopoly implementation with Penn locations, jail mechanics, save/load functionality, and a configurable board loaded from text files. Built with Java Swing using an MVC architecture.
           </p>
-          <div class="btn-row">
-            <a href="https://github.com/mlxelle/pennopoly" class="btn" target="_blank">GitHub</a>
+          <div class="intro-links">
+            <a href="https://github.com/mlxelle/pennopoly" target="_blank">GitHub</a>
           </div>
         </div>
       </article>

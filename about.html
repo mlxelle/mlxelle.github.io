@@ -6,10 +6,11 @@
   <title>About — Michelle Lee</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
 </head>
-<body>
+<body class="about-page">
 
   <nav>
     <a href="index.html" class="nav-logo">M. Lee</a>
@@ -39,9 +40,9 @@
           When I'm not at my desk, you'll find me exploring natural science museums,
           hiking at a state park, or scrapbooking!
         </p>
-        <div class="btn-row">
-          <a href="resume.pdf" class="btn btn-pink" target="_blank">Download resume</a>
-          <a href="https://www.linkedin.com/in/michelle-lee-ab9937246/" class="btn" target="_blank">LinkedIn</a>
+        <div class="intro-links">
+          <a href="resume.pdf" target="_blank">Download resume</a>
+          <a href="https://www.linkedin.com/in/michelle-lee-ab9937246/" target="_blank">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -90,9 +91,8 @@
       <div class="note">
         <h2>What I work with</h2>
         <dl>
-          <dt>code</dt><dd>Java, Python, C++, Git</dd>
-          <dt>circuits</dt><dd>PCB design, perf board design, Altium Designer, Arduino, ESP32</dd>
-          <dt>simulation</dt><dd>LTspice, CircuitLab</dd>
+          <dt>code</dt><dd>Java, Python, OCaml, Git</dd>
+          <dt>circuits</dt><dd>Altium Designer, Arduino</dd>
           <dt>CAD</dt><dd>SolidWorks, AutoCAD</dd>
           <dt>docs</dt><dd>Microsoft Office</dd>
         </dl>
@@ -101,11 +101,11 @@
         <p>University of Pennsylvania, 2025–2029</p>
       </div>
       <div class="prints">
-        <figure class="print print-plane tape-sage">
+        <figure class="print print-plane">
           <img src="images/aerospace.png" alt="Labeled wiring inside an RC plane: receiver, battery connector, speed controller, and servo wires">
           <figcaption>inside our RC plane</figcaption>
         </figure>
-        <figure class="print print-board tape-lilac">
+        <figure class="print print-board">
           <img src="images/flight-sensors-board.png" alt="Hand-assembled flight data recorder board with an ESP32 and sensors">
           <figcaption>flight recorder</figcaption>
         </figure>

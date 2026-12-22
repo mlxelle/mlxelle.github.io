@@ -6,10 +6,12 @@
   <title>M. Lee — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="scrapbook.css" />
 </head>
-<body>
+<body class="about-page">
 
   <nav>
     <a href="index.html" class="nav-logo">M. Lee</a>
@@ -23,7 +25,7 @@
   <main class="page">
 
     <!-- Hero -->
-    <section class="hero">
+    <section class="home-hero">
       <div>
         <h1>Hello, I'm Michelle Lee</h1>
         <p>
@@ -31,9 +33,9 @@
           working on hands-on projects that combine hardware and software, and I’m
           always looking for new challenges that push me to learn and create!
         </p>
-        <div class="btn-row">
-          <a href="projects.html" class="btn btn-pink">View work</a>
-          <a href="resume.pdf" class="btn" target="_blank">Resume</a>
+        <div class="intro-links">
+          <a href="projects.html">View work</a>
+          <a href="resume.pdf" target="_blank">Resume</a>
         </div>
       </div>
       <svg class="hero-flight" viewBox="0 0 470 350" aria-hidden="true">
@@ -57,14 +59,14 @@
           </figure>
         </div>
         <div>
-          <h2>Penn Aerial Robotics: <span style="white-space:nowrap">In-Flight</span> Sensors</h2>
+          <h2>Penn Aerial Robotics: <span class="nowrap">In-Flight</span> Sensors</h2>
           <p class="project-skills">ESP32, Embedded C, Sensor Integration, Python</p>
           <p>
             Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis.
           </p>
-          <div class="btn-row">
-            <a href="https://github.com/pennaerial/blackbox" class="btn btn-pink" target="_blank">View on GitHub</a>
-            <a href="projects.html" class="btn">All projects</a>
+          <div class="intro-links">
+            <a href="https://github.com/pennaerial/blackbox" target="_blank">View on GitHub</a>
+            <a href="projects.html">All projects</a>
           </div>
         </div>
       </div>
@@ -84,8 +86,8 @@
           and cafe hopping around the city!
           </p>
         </div>
-        <div class="btn-row">
-          <a href="about.html" class="btn">Read more</a>
+        <div class="intro-links">
+          <a href="about.html">Read more</a>
         </div>
       </div>
     </section>
