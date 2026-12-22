@@ -6,7 +6,7 @@
   <title>Projects — M. Lee</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -22,111 +22,121 @@
 
   <main class="page">
 
-    <span class="label">Work</span>
-    <h1>Projects</h1>
-    <div class="divider"></div>
-    <p> Some things I've built :) </p>
+    <header class="projects-head">
+      <h1>Projects</h1>
+      <p>Some things I've built :)</p>
+    </header>
 
-    <div class="projects-grid">
+    <div class="projects">
 
-      <div class="project-card">
-        <img src="images/flight-sensors-dashboard.png" alt="Python ground-station dashboard replaying a flight log, with airspeed, altitude, attitude, and IMU plots" style="width:100%; border-radius:6px; margin-bottom:0.75rem;">
-        <div style="display:flex; gap:0.75rem; width:60%; margin-bottom:1.25rem;">
-          <img src="images/flight-sensors-board.png" alt="Hand-assembled perf board with ESP32, SD card module, IMU, and barometric sensor" style="flex:1; min-width:0; aspect-ratio:5/7; object-fit:cover; border-radius:6px;">
-          <img src="images/flight-sensors-test-stand.png" alt="Sensor board wired to a motor thrust stand, speed controller, and battery on a workbench" style="flex:1; min-width:0; aspect-ratio:5/7; object-fit:cover; border-radius:6px;">
-        </div>
-        <div class="project-card-header">
-          <h3>Penn Aerial Robotics — In-Flight Sensors</h3>
-          <div class="project-links">
-            <a href="https://github.com/pennaerial/blackbox" class="project-link" target="_blank">GitHub ↗</a>
+      <article class="project">
+        <div class="project-media">
+          <figure class="print tape-sage tilt-l">
+            <img src="images/flight-sensors-dashboard.png" alt="Python ground-station dashboard replaying a flight log, with airspeed, altitude, attitude, and IMU plots">
+            <figcaption>replaying a flight log</figcaption>
+          </figure>
+          <div class="project-pair">
+            <figure class="print tape-lilac tilt-r">
+              <img src="images/flight-sensors-board.png" alt="Hand-assembled perf board with ESP32, SD card module, IMU, and barometric sensor">
+              <figcaption>the board</figcaption>
+            </figure>
+            <figure class="print tilt-l">
+              <img src="images/flight-sensors-test-stand.png" alt="Sensor board wired to a motor thrust stand, speed controller, and battery on a workbench">
+              <figcaption>on the test stand</figcaption>
+            </figure>
           </div>
         </div>
-        <div class="tag-list">
-          <span class="tag">ESP32</span>
-          <span class="tag">Embedded C</span>
-          <span class="tag">Sensor Integration</span>
-          <span class="tag">Python</span>
-        </div>
-        <p>
-          Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis.
-        </p>
-      </div>
-
-      <div class="project-card">
-        <div style="display:flex; align-items:flex-start; gap:0.75rem; margin-bottom:1.25rem;">
-          <video src="images/ecg-demo.mp4" autoplay loop muted playsinline aria-label="ECG monitor demo showing the oscilloscope signal and an electrode on a forearm" style="flex:0.5625; min-width:0; aspect-ratio:9/16; object-fit:cover; border-radius:6px;"></video>
-          <img src="images/ecg-waveform.png" alt="Raw and filtered ECG waveforms with detected heartbeats marked" style="flex:1.54; min-width:0; aspect-ratio:796/517; border-radius:6px;">
-        </div>
-        <div class="project-card-header">
-          <h3>ECG Monitor</h3>
-          <div class="project-links">
-            <a href="ECG_Monitor_Report.pdf" class="project-link" target="_blank">Report ↗</a>
+        <div>
+          <h2>Penn Aerial Robotics: <span style="white-space:nowrap">In-Flight</span> Sensors</h2>
+          <p class="project-skills">ESP32, Embedded C, Sensor Integration, Python</p>
+          <p>
+            Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis.
+          </p>
+          <div class="btn-row">
+            <a href="https://github.com/pennaerial/blackbox" class="btn" target="_blank">GitHub</a>
           </div>
         </div>
-        <div class="tag-list">
-          <span class="tag">Analog Circuit Design</span>
-          <span class="tag">Signal Processing</span>
-          <span class="tag">Embedded Systems</span>
-        </div>
-        <p>
-          Built a portable, battery-powered ECG monitor that picks up the heart's millivolt-level electrical signal through skin electrodes and turns it into a clean waveform. The signal is digitized on an nRF52840 microcontroller and streamed over Bluetooth to a laptop, where a Python script displays the heartbeat waveform and calculates heart rate in real time.
-        </p>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="images/wake-up-glasses.png" alt="Wake-Up Glasses prototype — headband with Raspberry Pi Pico and sensor wiring" style="width:30%; border-radius:6px; margin-bottom:1.25rem;">
-        <div class="project-card-header">
-          <h3>Wake-Up Glasses — Drowsiness Detection Wearable</h3>
-          <div class="project-links">
-            <a href="https://devpost.com/software/wake-up-glasses" class="project-link" target="_blank">Devpost ↗</a>
+      <article class="project">
+        <div class="project-media project-side">
+          <figure class="print print-video tilt-l">
+            <video src="images/ecg-demo.mp4" autoplay loop muted playsinline aria-label="ECG monitor demo showing the oscilloscope signal and an electrode on a forearm"></video>
+            <figcaption>on the scope</figcaption>
+          </figure>
+          <figure class="print print-chart tape-lilac tilt-r">
+            <img src="images/ecg-waveform.png" alt="Raw and filtered ECG waveforms with detected heartbeats marked">
+            <figcaption>finding heartbeats in Python</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h2>ECG Monitor</h2>
+          <p class="project-skills">Analog Circuit Design, Signal Processing, Embedded Systems</p>
+          <p>
+            Built a portable, battery-powered ECG monitor that picks up the heart's millivolt-level electrical signal through skin electrodes and turns it into a clean waveform. The signal is digitized on an nRF52840 microcontroller and streamed over Bluetooth to a laptop, where a Python script displays the heartbeat waveform and calculates heart rate in real time.
+          </p>
+          <div class="btn-row">
+            <a href="ECG_Monitor_Report.pdf" class="btn" target="_blank">Report</a>
           </div>
         </div>
-        <div class="tag-list">
-          <span class="tag">C++</span>
-          <span class="tag">Raspberry Pi Pico</span>
-          <span class="tag">IoT</span>
-        </div>
-        <p>
-          Collaborated with a 3-person team to design a headband that detects drowsiness through sensor data and delivers real-time IoT alerts to an Apple Watch using a Raspberry Pico-based control system. 
-        </p>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="images/aerospace.png" alt="Penn Aerospace Club RC plane" style="width:100%; border-radius:6px; margin-bottom:1.25rem;">
-        <div class="project-card-header">
-          <h3>Penn Aerospace Club — Propulsion &amp; Avionics RC Plane</h3>
-          <div class="project-links">
-            <a href="2026DBF_UniversityOfPennsylvania_PROPOSAL.pdf" class="project-link" target="_blank">Proposal ↗</a>
+      <article class="project">
+        <div class="project-media">
+          <figure class="print print-small tape-sage tilt-r">
+            <img src="images/wake-up-glasses.png" alt="Wake-Up Glasses prototype: headband with Raspberry Pi Pico and sensor wiring">
+            <figcaption>the prototype</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h2>Wake-Up Glasses: Drowsiness Detection Wearable</h2>
+          <p class="project-skills">C++, Raspberry Pi Pico, IoT</p>
+          <p>
+            Collaborated with a 3-person team to design a headband that detects drowsiness through sensor data and delivers real-time IoT alerts to an Apple Watch using a Raspberry Pico-based control system.
+          </p>
+          <div class="btn-row">
+            <a href="https://devpost.com/software/wake-up-glasses" class="btn" target="_blank">Devpost</a>
           </div>
         </div>
-        <div class="tag-list">
-          <span class="tag">Avionics</span>
-          <span class="tag">Propulsion</span>
-          <span class="tag">AIAA</span>
-        </div>
-        <p>
-          Designing, testing, and optimizing propulsion systems to improve aircraft performance for the AIAA Design/Build/Fly Competition.
-        </p>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="images/pennopoly.png" alt="PennOpoly game screenshot" style="width:50%; border-radius:6px; margin-bottom:1.25rem;">
-        <div class="project-card-header">
-          <h3>PennOpoly</h3>
-          <div class="project-links">
-            <a href="https://github.com/mlxelle/pennopoly" class="project-link" target="_blank">GitHub ↗</a>
+      <article class="project">
+        <div class="project-media">
+          <figure class="print tilt-r">
+            <img src="images/aerospace.png" alt="Labeled wiring inside an RC plane: receiver, battery connector, speed controller, and servo wires">
+            <figcaption>inside our RC plane</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h2>Penn Aerospace Club: Propulsion &amp; Avionics RC Plane</h2>
+          <p class="project-skills">Avionics, Propulsion, AIAA</p>
+          <p>
+            Designing, testing, and optimizing propulsion systems to improve aircraft performance for the AIAA Design/Build/Fly Competition.
+          </p>
+          <div class="btn-row">
+            <a href="2026DBF_UniversityOfPennsylvania_PROPOSAL.pdf" class="btn" target="_blank">Proposal</a>
           </div>
         </div>
-        <div class="tag-list">
-          <span class="tag">Java</span>
-          <span class="tag">Swing</span>
-          <span class="tag">MVC</span>
-        </div>
-        <p>
-          A University of Pennsylvania-themed two-player Monopoly implementation with Penn locations, jail mechanics, save/load functionality, and a configurable board loaded from text files. Built with Java Swing using an MVC architecture.
-        </p>
-      </div>
+      </article>
 
+      <article class="project">
+        <div class="project-media">
+          <figure class="print print-medium tape-lilac tilt-l">
+            <img src="images/pennopoly.png" alt="PennOpoly game screenshot">
+            <figcaption>your move</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h2>PennOpoly</h2>
+          <p class="project-skills">Java, Swing, MVC</p>
+          <p>
+            A University of Pennsylvania-themed two-player Monopoly implementation with Penn locations, jail mechanics, save/load functionality, and a configurable board loaded from text files. Built with Java Swing using an MVC architecture.
+          </p>
+          <div class="btn-row">
+            <a href="https://github.com/mlxelle/pennopoly" class="btn" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
 
     </div>
   </main>

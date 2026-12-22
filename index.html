@@ -6,7 +6,7 @@
   <title>M. Lee — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -24,53 +24,70 @@
 
     <!-- Hero -->
     <section class="hero">
-      <p class="hero-greeting">Hello, I'm</p>
-      <h1>Michelle Lee</h1>
-      <div class="divider"></div>
-      <p class="hero-sub">
-        Studying electrical engineering at the University of Pennsylvania. I like 
-        working on hands-on projects that combine hardware and software, and I’m 
-        always looking for new challenges that push me to learn and create!
-      </p>
-      <div class="hero-actions">
-        <a href="projects.html" class="btn btn-primary">View Work</a>
-        <a href="resume.pdf" class="btn btn-outline" target="_blank">Resume</a>
+      <div>
+        <h1>Hello, I'm Michelle Lee</h1>
+        <p>
+          Studying electrical engineering at the University of Pennsylvania. I like
+          working on hands-on projects that combine hardware and software, and I’m
+          always looking for new challenges that push me to learn and create!
+        </p>
+        <div class="btn-row">
+          <a href="projects.html" class="btn btn-pink">View work</a>
+          <a href="resume.pdf" class="btn" target="_blank">Resume</a>
+        </div>
       </div>
+      <svg class="hero-flight" viewBox="0 0 470 350" aria-hidden="true">
+        <path class="flight-line" d="M10 330 C120 330 210 290 260 210 C300 140 250 80 200 110 C150 140 190 220 270 200 C330 185 350 140 388 96" />
+        <g transform="translate(392 92) rotate(-45) scale(1.5) translate(-6 -21)" fill="#efc9d0" stroke="#2b2527" stroke-width="2.5" stroke-linejoin="round">
+          <path d="M8 20 L3 7 L10 7 L19 17 Z" />
+          <path d="M7 19 Q30 13 50 16 Q61 18 61 22 Q60 26 48 27 Q24 29 9 24 Z" />
+          <path d="M27 22 L41 22 L27 37 L20 37 Z" fill="#fff" />
+        </g>
+      </svg>
     </section>
 
-    <!-- Featured project teaser -->
-    <section class="section">
-      <div class="section-header">
-        <h2>Featured Project</h2>
-        <a href="projects.html" class="section-link">All Projects →</a>
-      </div>
-      <div class="featured-card">
-        <img src="images/flight-sensors-dashboard.png" alt="Python ground-station dashboard replaying a flight log, with airspeed, altitude, attitude, and IMU plots" style="width:100%; border-radius:6px; margin-bottom:1.25rem;">
-        <h3>Penn Aerial Robotics — In-Flight Sensors</h3>
-        <div class="tag-list">
-          <span class="tag">ESP32</span>
-          <span class="tag">Embedded C</span>
-          <span class="tag">Sensor Integration</span>
-          <span class="tag">Python</span>
+    <!-- Featured project -->
+    <section class="home-section">
+      <h2>Featured project</h2>
+      <div class="project">
+        <div class="project-media">
+          <figure class="print tape-sage tilt-l">
+            <img src="images/flight-sensors-dashboard.png" alt="Python ground-station dashboard replaying a flight log, with airspeed, altitude, attitude, and IMU plots">
+            <figcaption>replaying a flight log</figcaption>
+          </figure>
         </div>
-        <p>
-          Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis.
-        </p>
-        <a href="https://github.com/pennaerial/blackbox" class="btn btn-outline" style="margin-left:0;" target="_blank">View on GitHub →</a>
+        <div>
+          <h2>Penn Aerial Robotics: <span style="white-space:nowrap">In-Flight</span> Sensors</h2>
+          <p class="project-skills">ESP32, Embedded C, Sensor Integration, Python</p>
+          <p>
+            Built an ESP32 flight data recorder for competition RC aircraft, assembling the perf board that logs barometric altitude, pitot-tube airspeed, IMU, and battery power data to an SD card, with WiFi field setup and a Python ground-station dashboard for live viewing and replay. Calibrated airspeed in a wind tunnel and flew the system in November 2026 flight tests, where it captured full sensor data through two crashes for failure analysis.
+          </p>
+          <div class="btn-row">
+            <a href="https://github.com/pennaerial/blackbox" class="btn btn-pink" target="_blank">View on GitHub</a>
+            <a href="projects.html" class="btn">All projects</a>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- About teaser -->
-    <section class="section">
-      <div class="section-header">
-        <h2>About Me</h2>
-        <a href="about.html" class="section-link">More →</a>
+    <section class="home-section home-about">
+      <figure class="print tilt-l">
+        <img src="images/michelle.JPEG" alt="Michelle Lee">
+        <figcaption>me!</figcaption>
+      </figure>
+      <div>
+        <div class="note">
+          <h2>About me</h2>
+          <p>
+            I'm based in New York City &amp; Philadelphia. I love avionics &amp; aerospace, design,
+          and cafe hopping around the city!
+          </p>
+        </div>
+        <div class="btn-row">
+          <a href="about.html" class="btn">Read more</a>
+        </div>
       </div>
-      <p>
-        I'm based in New York City & Philadelphia. I love avionics & aerospace, design,
-        and cafe hopping around the city!
-      </p>
-      <a href="about.html" class="btn btn-outline" style="margin-left:0; margin-top:0.5rem;">Read More →</a>
     </section>
 
   </main>
