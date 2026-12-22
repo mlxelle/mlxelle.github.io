@@ -6,10 +6,11 @@
   <title>About — Michelle Lee</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nanum+Pen+Script&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="about.css" />
 </head>
-<body>
+<body class="about-page">
 
   <nav>
     <a href="index.html" class="nav-logo">M. Lee</a>
@@ -23,87 +24,92 @@
   <main class="page">
 
     <!-- Intro -->
-    <section class="about-intro">
-      <div style="display:flex; gap:2rem; align-items:flex-start; flex-wrap:wrap;">
-        <img src="images/michelle.JPEG" alt="Michelle Lee" class="about-photo" style="object-position: center 30%;">
-        <div class="about-text">
-          <span class="label">About</span>
-          <h1>Michelle Lee</h1>
-          <div class="divider"></div>
-          <p>
-            Hi! I'm a student studying Electrical Engineering at the University of Pennsylvania. 
-            I love building things that are
-            both functional and beautiful, and my favorite things to build are ones that can fly! 
-          </p>
-          
-          <p>
-            When I'm not at my desk, you'll find me exploring natural science museums,
-            hiking at a state park, or scrapbooking!
-          </p>
-          <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top:0.5rem;">
-            <a href="resume.pdf" class="btn btn-primary" target="_blank">Download Resume</a>
-            <a href="https://www.linkedin.com/in/michelle-lee-ab9937246/" class="btn btn-outline" target="_blank" style="margin-left:0;">LinkedIn →</a>
-          </div>
+    <section class="spread">
+      <figure class="print print-me">
+        <img src="images/michelle.JPEG" alt="Michelle Lee">
+        <figcaption>me!</figcaption>
+      </figure>
+      <div class="intro">
+        <h1>Hi, I'm Michelle</h1>
+        <p>
+          I'm a student studying Electrical Engineering at the University of Pennsylvania.
+          I love building things that are both functional and beautiful, and my favorite
+          things to build are ones that can fly!
+        </p>
+        <p>
+          When I'm not at my desk, you'll find me exploring natural science museums,
+          hiking at a state park, or scrapbooking!
+        </p>
+        <div class="intro-links">
+          <a href="resume.pdf" target="_blank">Download resume</a>
+          <a href="https://www.linkedin.com/in/michelle-lee-ab9937246/" target="_blank">LinkedIn</a>
         </div>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section class="section">
-      <span class="label">Skills</span>
-      <h2>What I Work With</h2>
-      <div class="skills-grid">
-        <div class="skill-item">Java</div>
-        <div class="skill-item">Python</div>
-        <div class="skill-item">Git</div>
-        <div class="skill-item">OCaml</div>
-        <div class="skill-item">AutoCad</div>
-        <div class="skill-item">Solidworks</div>
-        <div class="skill-item">Altium Designer</div>
-        <div class="skill-item">Arduino</div>
-        <div class="skill-item">Microsoft Office</div>
+    <!-- Experience: newest first here; the flight path draws it left to right, oldest to newest -->
+    <section class="route">
+      <h2>Where I've worked &amp; what's next</h2>
+      <div class="route-map">
+        <svg class="route-line" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M10 250 C90 240 180 222 260 200 S430 152 510 130 S680 92 760 70 S890 34 935 16" />
+        </svg>
+        <svg class="route-plane" viewBox="0 0 64 40" aria-hidden="true">
+          <g fill="#efc9d0" stroke="#2b2527" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M8 20 L3 7 L10 7 L19 17 Z" />
+            <path d="M7 19 Q30 13 50 16 Q61 18 61 22 Q60 26 48 27 Q24 29 9 24 Z" />
+            <path d="M27 22 L41 22 L27 37 L20 37 Z" fill="#fff" />
+          </g>
+        </svg>
+        <ul class="route-stops">
+          <li>
+            <span class="stop-when">Summer 2027</span>
+            <span class="stop-role">Mission Systems Engineer</span>
+            <span class="stop-place">Northrop Grumman</span>
+          </li>
+          <li>
+            <span class="stop-when">Spring 2027</span>
+            <span class="stop-role">Engineering Electromagnetics Teaching Assistant</span>
+            <span class="stop-place">University of Pennsylvania</span>
+          </li>
+          <li>
+            <span class="stop-when">Fall 2026</span>
+            <span class="stop-role">Programming Languages and Techniques Teaching Assistant</span>
+            <span class="stop-place">University of Pennsylvania</span>
+          </li>
+          <li>
+            <span class="stop-when">Summer 2026</span>
+            <span class="stop-role">Engineering Intern</span>
+            <span class="stop-place">Microgrid Networks, LLC</span>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section class="section">
-      <span class="label">Experience</span>
-      <h2>Where I've Worked</h2>
-      <ul class="experience-list">
-        <li>
-          <span class="exp-role">Mission Systems Engineer</span>
-          <span class="exp-company">Northrop Grumman</span>
-          <span class="exp-period">Summer 2027</span>
-        </li>
-        <li>
-          <span class="exp-role">Engineering Electromagnetics Teaching Assistant</span>
-          <span class="exp-company">University of Pennsylvania</span>
-          <span class="exp-period">Spring 2027</span>
-        </li>
-        <li>
-          <span class="exp-role">Programming Languages and Techniques Teaching Assistant</span>
-          <span class="exp-company">University of Pennsylvania</span>
-          <span class="exp-period">Fall 2026</span>
-        </li>
-        <li>
-          <span class="exp-role">Engineering Intern</span>
-          <span class="exp-company">Microgrid Networks, LLC</span>
-          <span class="exp-period">Summer 2026</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Education -->
-    <section class="section">
-      <span class="label">Education</span>
-      <h2>Background</h2>
-      <ul class="experience-list">
-        <li>
-          <span class="exp-role">B.S. in Electrical Engineering</span>
-          <span class="exp-company">University of Pennsylvania</span>
-          <span class="exp-period">2025 — 2029</span>
-        </li>
-      </ul>
+    <!-- Skills and education -->
+    <section class="bench">
+      <div class="note">
+        <h2>What I work with</h2>
+        <dl>
+          <dt>code</dt><dd>Java, Python, OCaml, Git</dd>
+          <dt>circuits</dt><dd>Altium Designer, Arduino</dd>
+          <dt>CAD</dt><dd>SolidWorks, AutoCAD</dd>
+          <dt>docs</dt><dd>Microsoft Office</dd>
+        </dl>
+        <h2 class="school">What I'm studying</h2>
+        <p>B.S. in Electrical Engineering</p>
+        <p>University of Pennsylvania, 2025–2029</p>
+      </div>
+      <div class="prints">
+        <figure class="print print-plane">
+          <img src="images/aerospace.png" alt="Labeled wiring inside an RC plane: receiver, battery connector, speed controller, and servo wires">
+          <figcaption>inside our RC plane</figcaption>
+        </figure>
+        <figure class="print print-board">
+          <img src="images/flight-sensors-board.png" alt="Hand-assembled flight data recorder board with an ESP32 and sensors">
+          <figcaption>flight recorder</figcaption>
+        </figure>
+      </div>
     </section>
 
   </main>
