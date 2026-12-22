@@ -18,9 +18,8 @@ Based in New York City & Philadelphia
 |---|---|---|
 | [Wake-Up Glasses](https://devpost.com/software/wake-up-glasses) | Drowsiness detection wearable with real-time Apple Watch alerts | C++, Raspberry Pi Pico, IoT |
 | [Penn Aerospace Club — RC Plane](https://mlxelle.github.io/projects.html) | Propulsion & avionics systems for AIAA Design/Build/Fly | Avionics, Propulsion |
-| [Dead Zone Detective](https://github.com/mlxelle/dead-zone-detective) | Predictive broadband gap dashboard for Philadelphia | Python, React, D3 |
+| [Penn Aerial Robotics — In-Flight Sensors](https://mlxelle.github.io/projects.html) | ESP32 flight data recorder with Python ground-station dashboard for RC aircraft | ESP32, Embedded C, Python |
 | [PennOpoly](https://github.com/mlxelle/pennopoly) | Penn-themed two-player Monopoly with MVC architecture | Java, Swing |
-| [ChatterBot](https://github.com/mlxelle/chatterbot) | Markov Chain text generator trained on social media posts | Java |
 
 ---
 
